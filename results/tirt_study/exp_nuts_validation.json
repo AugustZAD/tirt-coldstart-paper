@@ -1,0 +1,313 @@
+{
+  "K": 6,
+  "rho": 0.3,
+  "agree_frac": 0.5,
+  "n_users": 6,
+  "draws": 1000,
+  "tune": 1000,
+  "chains": 4,
+  "seed_users": 20260535,
+  "seed_bank": 20260621,
+  "note": "Laplace-Gaussian vs PyMC/NUTS on a subset of the EXP1/EXP4 cells; gaps are max over the K coordinates.",
+  "cells": [
+    {
+      "cell": "standard_normal_k1",
+      "k": 1,
+      "prior": "flat",
+      "prior_sigma": 1.0,
+      "max_abs_mean_gap": 0.05987729531613667,
+      "max_abs_sd_gap": 0.043493909173016765,
+      "max_rhat": 1.003319475803722,
+      "mean_abs_mean_gap": 0.05271612318837516,
+      "mean_abs_sd_gap": 0.024872585727060675,
+      "rows": [
+        {
+          "user": 0,
+          "max_abs_mean_gap": 0.04800699299140021,
+          "max_abs_sd_gap": 0.03784088385815354,
+          "max_rhat": 1.0032695559001918
+        },
+        {
+          "user": 1,
+          "max_abs_mean_gap": 0.051733228658051855,
+          "max_abs_sd_gap": 0.043493909173016765,
+          "max_rhat": 1.0025209067619196
+        },
+        {
+          "user": 2,
+          "max_abs_mean_gap": 0.054465810931880465,
+          "max_abs_sd_gap": 0.022652674549690555,
+          "max_rhat": 1.000847660460208
+        },
+        {
+          "user": 3,
+          "max_abs_mean_gap": 0.05987729531613667,
+          "max_abs_sd_gap": 0.01174610763954953,
+          "max_rhat": 1.003319475803722
+        },
+        {
+          "user": 4,
+          "max_abs_mean_gap": 0.04595410273687628,
+          "max_abs_sd_gap": 0.014448310469982406,
+          "max_rhat": 1.0027541880808069
+        },
+        {
+          "user": 5,
+          "max_abs_mean_gap": 0.05625930849590549,
+          "max_abs_sd_gap": 0.019053628671971246,
+          "max_rhat": 1.0022162522640468
+        }
+      ]
+    },
+    {
+      "cell": "standard_normal_k3",
+      "k": 3,
+      "prior": "flat",
+      "prior_sigma": 1.0,
+      "max_abs_mean_gap": 0.10829466528481424,
+      "max_abs_sd_gap": 0.040492007067645996,
+      "max_rhat": 1.0049742059396987,
+      "mean_abs_mean_gap": 0.05624700835421145,
+      "mean_abs_sd_gap": 0.026759224302459417,
+      "rows": [
+        {
+          "user": 0,
+          "max_abs_mean_gap": 0.10829466528481424,
+          "max_abs_sd_gap": 0.02206725629006201,
+          "max_rhat": 1.001647290506025
+        },
+        {
+          "user": 1,
+          "max_abs_mean_gap": 0.04130925288347409,
+          "max_abs_sd_gap": 0.021119029454111815,
+          "max_rhat": 1.0049742059396987
+        },
+        {
+          "user": 2,
+          "max_abs_mean_gap": 0.050620831131346355,
+          "max_abs_sd_gap": 0.021857754505872573,
+          "max_rhat": 1.0014080887089067
+        },
+        {
+          "user": 3,
+          "max_abs_mean_gap": 0.04162857180442958,
+          "max_abs_sd_gap": 0.04006286750529875,
+          "max_rhat": 1.001439871949974
+        },
+        {
+          "user": 4,
+          "max_abs_mean_gap": 0.05654356472154176,
+          "max_abs_sd_gap": 0.014956430991765357,
+          "max_rhat": 1.002396523199457
+        },
+        {
+          "user": 5,
+          "max_abs_mean_gap": 0.03908516429966269,
+          "max_abs_sd_gap": 0.040492007067645996,
+          "max_rhat": 1.0040665531441926
+        }
+      ]
+    },
+    {
+      "cell": "standard_normal_k5",
+      "k": 5,
+      "prior": "flat",
+      "prior_sigma": 1.0,
+      "max_abs_mean_gap": 0.10129262583537635,
+      "max_abs_sd_gap": 0.031015325616969847,
+      "max_rhat": 1.0042092349757534,
+      "mean_abs_mean_gap": 0.06974068261453821,
+      "mean_abs_sd_gap": 0.02220985805613962,
+      "rows": [
+        {
+          "user": 0,
+          "max_abs_mean_gap": 0.06001036215421374,
+          "max_abs_sd_gap": 0.031015325616969847,
+          "max_rhat": 1.0022054212392122
+        },
+        {
+          "user": 1,
+          "max_abs_mean_gap": 0.07054217657306833,
+          "max_abs_sd_gap": 0.015306465711232842,
+          "max_rhat": 1.0024108112453127
+        },
+        {
+          "user": 2,
+          "max_abs_mean_gap": 0.06735058908640834,
+          "max_abs_sd_gap": 0.02650240515952007,
+          "max_rhat": 1.0008281309430946
+        },
+        {
+          "user": 3,
+          "max_abs_mean_gap": 0.06356473728990353,
+          "max_abs_sd_gap": 0.017088433617553966,
+          "max_rhat": 1.0042092349757534
+        },
+        {
+          "user": 4,
+          "max_abs_mean_gap": 0.10129262583537635,
+          "max_abs_sd_gap": 0.023447087131269972,
+          "max_rhat": 1.0013100570460682
+        },
+        {
+          "user": 5,
+          "max_abs_mean_gap": 0.05568360474825895,
+          "max_abs_sd_gap": 0.01989943110029102,
+          "max_rhat": 1.0018544584267242
+        }
+      ]
+    },
+    {
+      "cell": "calibrated_k5",
+      "k": 5,
+      "prior": "calibrated",
+      "prior_sigma": 0.4,
+      "max_abs_mean_gap": 0.013249429748802832,
+      "max_abs_sd_gap": 0.018380160149392255,
+      "max_rhat": 1.0047381584113373,
+      "mean_abs_mean_gap": 0.007902162927713313,
+      "mean_abs_sd_gap": 0.009526620902811284,
+      "rows": [
+        {
+          "user": 0,
+          "max_abs_mean_gap": 0.010496412566069147,
+          "max_abs_sd_gap": 0.007575375119828032,
+          "max_rhat": 1.0023464267135371
+        },
+        {
+          "user": 1,
+          "max_abs_mean_gap": 0.006252336728059138,
+          "max_abs_sd_gap": 0.005312858536322296,
+          "max_rhat": 1.0035478722326527
+        },
+        {
+          "user": 2,
+          "max_abs_mean_gap": 0.013249429748802832,
+          "max_abs_sd_gap": 0.018380160149392255,
+          "max_rhat": 1.0018024559026932
+        },
+        {
+          "user": 3,
+          "max_abs_mean_gap": 0.007839765459847658,
+          "max_abs_sd_gap": 0.007952789289750684,
+          "max_rhat": 1.0027843221396788
+        },
+        {
+          "user": 4,
+          "max_abs_mean_gap": 0.005631483231042511,
+          "max_abs_sd_gap": 0.009218860368022885,
+          "max_rhat": 1.0047381584113373
+        },
+        {
+          "user": 5,
+          "max_abs_mean_gap": 0.003943549832458593,
+          "max_abs_sd_gap": 0.00871968195355155,
+          "max_rhat": 1.0027970009939164
+        }
+      ]
+    },
+    {
+      "cell": "miscal_moderate_k5",
+      "k": 5,
+      "prior": "miscal_moderate",
+      "prior_sigma": 0.5,
+      "max_abs_mean_gap": 0.016859108136662915,
+      "max_abs_sd_gap": 0.019259322524614375,
+      "max_rhat": 1.0025981954263101,
+      "mean_abs_mean_gap": 0.011358523725017259,
+      "mean_abs_sd_gap": 0.015442738639022255,
+      "rows": [
+        {
+          "user": 0,
+          "max_abs_mean_gap": 0.008763122155785563,
+          "max_abs_sd_gap": 0.009819664839014808,
+          "max_rhat": 1.0018263234743943
+        },
+        {
+          "user": 1,
+          "max_abs_mean_gap": 0.010744606435732384,
+          "max_abs_sd_gap": 0.013678814931988581,
+          "max_rhat": 1.0025981954263101
+        },
+        {
+          "user": 2,
+          "max_abs_mean_gap": 0.009544594824297706,
+          "max_abs_sd_gap": 0.01778148106952715,
+          "max_rhat": 1.0025225736501409
+        },
+        {
+          "user": 3,
+          "max_abs_mean_gap": 0.012199191974648582,
+          "max_abs_sd_gap": 0.01585943523768857,
+          "max_rhat": 1.0019099506154654
+        },
+        {
+          "user": 4,
+          "max_abs_mean_gap": 0.016859108136662915,
+          "max_abs_sd_gap": 0.01625771323130004,
+          "max_rhat": 1.00121099609717
+        },
+        {
+          "user": 5,
+          "max_abs_mean_gap": 0.010040518822976408,
+          "max_abs_sd_gap": 0.019259322524614375,
+          "max_rhat": 1.0019456496317642
+        }
+      ]
+    },
+    {
+      "cell": "miscal_severe_k5",
+      "k": 5,
+      "prior": "miscal_severe",
+      "prior_sigma": 0.5,
+      "max_abs_mean_gap": 0.013841367731224463,
+      "max_abs_sd_gap": 0.01781215541300879,
+      "max_rhat": 1.0033769819932357,
+      "mean_abs_mean_gap": 0.01136105495223235,
+      "mean_abs_sd_gap": 0.01383110346718694,
+      "rows": [
+        {
+          "user": 0,
+          "max_abs_mean_gap": 0.009946886395119758,
+          "max_abs_sd_gap": 0.011535423322840022,
+          "max_rhat": 1.003019727849845
+        },
+        {
+          "user": 1,
+          "max_abs_mean_gap": 0.007403398444390419,
+          "max_abs_sd_gap": 0.012477230348155233,
+          "max_rhat": 1.0026825940590665
+        },
+        {
+          "user": 2,
+          "max_abs_mean_gap": 0.013045772281861545,
+          "max_abs_sd_gap": 0.008637182547842015,
+          "max_rhat": 1.0019099395317599
+        },
+        {
+          "user": 3,
+          "max_abs_mean_gap": 0.012663354453006592,
+          "max_abs_sd_gap": 0.015447274928020838,
+          "max_rhat": 1.0033769819932357
+        },
+        {
+          "user": 4,
+          "max_abs_mean_gap": 0.013841367731224463,
+          "max_abs_sd_gap": 0.01781215541300879,
+          "max_rhat": 1.0018915850499737
+        },
+        {
+          "user": 5,
+          "max_abs_mean_gap": 0.011265550407791314,
+          "max_abs_sd_gap": 0.01707735424325474,
+          "max_rhat": 1.0032044943986502
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "max_abs_mean_gap_overall": 0.10829466528481424,
+    "max_abs_sd_gap_overall": 0.043493909173016765,
+    "max_rhat_overall": 1.0049742059396987
+  }
+}

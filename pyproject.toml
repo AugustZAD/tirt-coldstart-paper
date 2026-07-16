@@ -1,0 +1,20 @@
+[project]
+name = "tirt-coldstart-paper"
+version = "0.1.0"
+description = "Mixed keying and content-derived priors for short forced-choice preference onboarding: a Thurstonian-IRT simulation study (target: Behavior Research Methods)"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    # <3.11: arviz 1.1.0 (nuts extra) imports matplotlib.style.core, removed in 3.11
+    "matplotlib>=3.9,<3.11",
+]
+
+[project.optional-dependencies]
+# Pinned to a combination verified to import and run nuts_validation.py
+# end-to-end (see A-REPLICATION.md); unbounded floors resolve to an
+# arviz/pymc pair whose import chain is broken.
+nuts = ["pymc==6.0.1", "arviz==1.1.0"]
+
+[tool.uv]
+package = false

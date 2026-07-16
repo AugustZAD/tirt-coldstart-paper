@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+sn-jnl.cls
+sn-*.bst
+*.eps
+A-manuscript.pdf
